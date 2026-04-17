@@ -1,6 +1,19 @@
-# Interview Prep Planner
+<div align="center">
+  <h1>🎯 Interview Prep Planner</h1>
+  <p>A full-stack application that generates a <b>day-wise coding interview preparation plan</b> tailored to a specific company, role, and interview date.</p>
 
-A full-stack application that generates a **day-wise coding interview preparation plan** tailored to a specific company, role, and interview date.
+  <a href="https://interview-planner-neon.vercel.app">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-interview--planner--neon.vercel.app-blueviolet?style=for-the-badge" alt="Live Demo" />
+  </a>
+  
+  <br />
+  <br />
+
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" />
+  <img src="https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
+</div>
 
 ---
 
